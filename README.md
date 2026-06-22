@@ -79,20 +79,6 @@ Input Image (1 × 28 × 28)
 
 ---
 
-## Project Structure
-
-```text
-MNIST-Digit-Classifier/
-│
-├── train.py
-├── predict.py
-├── model.py
-├── digit_model.pth
-├── README.md
-└── sample_images/
-```
-
----
 
 ## Future Improvements
 
